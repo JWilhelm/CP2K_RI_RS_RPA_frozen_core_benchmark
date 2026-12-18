@@ -1,6 +1,6 @@
 # Frozen core for all-electron RI-RS RPA with k-points in CP2K: benchmark
 
-Inputs, outputs and scripts for the CP2K pull request <PR link>. The pull request adds the keyword `RI_RS_RPA%FROZEN_CORE_BELOW_FERMI_LEVEL [eV]` to the section `DFT%XC%WF_CORRELATION%RI_RS_RPA`. Frozen core means: the bands more than the given energy below the Fermi level at every k-point (core bands) are left out of the polarizability χ, so the core electrons are not correlated and the correlation between core and valence electrons is left out as well. The core bands stay in the exact exchange E^EXX and in the DFT energy.
+Inputs, outputs and scripts for the CP2K pull request https://github.com/cp2k/cp2k/pull/7085. The pull request adds the keyword `RI_RS_RPA%FROZEN_CORE_BELOW_FERMI_LEVEL [eV]` to the section `DFT%XC%WF_CORRELATION%RI_RS_RPA`. Frozen core means: the bands more than the given energy below the Fermi level at every k-point (core bands) are left out of the polarizability χ, so the core electrons are not correlated and the correlation between core and valence electrons is left out as well. The core bands stay in the exact exchange E^EXX and in the DFT energy.
 
 All runs were made with the current CP2K master plus this pull request. Cluster paths in the outputs are replaced by `<run_dir>`, `<user>` etc.
 
